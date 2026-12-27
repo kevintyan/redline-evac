@@ -1,0 +1,6 @@
+{
+  "name": "Redline Evac",
+  "description": "Top-down tactical zombie outbreak containment simulation with a procedural city map, spatial hash crowd physics, fortifications, and air support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
